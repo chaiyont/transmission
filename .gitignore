@@ -1,0 +1,8 @@
+# Data directories
+Download/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.env
